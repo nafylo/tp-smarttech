@@ -1,0 +1,17 @@
+groups: [glsi, direction]
+users:
+  bouki: {groups: [glsi]}
+  toto:  {groups: [glsi]}
+  dg:    {groups: [glsi, direction]}
+shares:
+  projets:
+    path: /srv/samba/projets
+    group: glsi
+    access: {bouki: rw, toto: r, dg: rw}
+  direction:
+    path: /srv/samba/direction
+    group: direction
+    encrypt: true
+    access: {dg: rw}
+  homes:
+    access: {owner: rw}

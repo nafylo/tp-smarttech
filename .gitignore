@@ -1,0 +1,5 @@
+*.cred*
+*.pass
+*.pcap
+.cred-*
+__pycache__/

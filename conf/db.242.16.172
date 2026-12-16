@@ -1,0 +1,6 @@
+$TTL 3600
+@  IN SOA srv.glsi.lan. admin.glsi.lan. (2 3600 900 604800 300)
+@  IN NS  srv.glsi.lan.
+10 IN PTR srv.glsi.lan.
+20 IN PTR pc-win.glsi.lan.
+50 IN PTR cli-linux.glsi.lan.
